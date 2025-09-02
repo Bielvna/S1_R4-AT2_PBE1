@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "nome": "Gabriel Viana",
+        "e-mail":"gabriel.viana@123"
+    },
+    {
+        "id": 2,
+        "nome": "Lucas Abdo",
+        "e-mail":"lucas.abdo@123"
+    },
+    {
+        "id": 3,
+        "nome": "Richard Cruz",
+        "e-mail":"richard.cruz@123"
+    },
+    {
+        "id": 4,
+        "nome": "Nicolas Coitin",
+        "e-mail":"nicolas.coitin@123"
+    },
+    {
+        "id": 5,
+        "nome": "Henrique Bezerra",
+        "e-mail":"henrique.bezerra@123"
+    }
+]

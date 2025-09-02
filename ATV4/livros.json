@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "titulo": "dora aventureira",
+        "autor": "Gabriel",
+        "ano": 2009
+    },
+    {
+        "id": 2,
+        "titulo": "branca de neve",
+        "autor": "richard",
+        "ano": 2000
+    },
+    {
+        "id": 3,
+        "titulo": "Cinderela e os sete anoes",
+        "autor": "Abdao",
+        "ano": 1996
+    }
+]
